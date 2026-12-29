@@ -1,7 +1,7 @@
-# Winget ile otomatik yazılım kurulumu
+# kavram adı
 
 ## Tanım
-(2-4 cümle, kendi cümlelerinle)
+
 
 ## İlgili notlar
 - [[ ]]

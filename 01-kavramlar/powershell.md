@@ -1,6 +1,6 @@
 
 
-# Powershell
+
 
 ## Tanım
 [PowerShell](https://learn.microsoft.com/en-us/powershell/)**, Windows bilgisayarları fareyle tıklamak yerine komutlar yazarak yönetmemizi ve tekrar eden işleri otomatikleştirmemizi sağlayan gelişmiş bir komut satırı aracıdır.**

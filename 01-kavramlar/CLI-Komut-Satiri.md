@@ -1,7 +1,4 @@
-
-# Winget ile otomatik yazılım kurulumu
-Tanım 
-
+# Tanım 
 CLI (Command Line Interface / Komut Satırı Arayüzü), bilgisayara fare ve grafiksel pencereler yerine doğrudan metin tabanlı komutlar yazarak talimat vermemizi sağlayan arayüzdür. Kullanıcılar işletim sistemiyle veya Winget gibi araçlarla doğrudan iletişim kurarak kurulum ve yönetim işlemlerini çok daha hızlı gerçekleştirir.
 
 
