@@ -1,5 +1,5 @@
-# 
-## Tanım
+
+# Tanım
 Bilgisayarımda kurulu olan programların güncel kalması güvenlik ve performans açısından çok önemli ama hepsini tek tek açıp güncellemek ciddi zaman alıyor. Bu rehberde [[Winget]] aracını kullanarak sistemdeki tüm yazılımları tek bir komutla nasıl tarayıp güncelleyebileceğimi anlatıyorum. Yeni bir güncelleme çıktığında ekstra indirme sitesi aramadan her şeyi saniyeler içinde son sürüme yükseltebiliyorum.
 
 ## İlgili notlar

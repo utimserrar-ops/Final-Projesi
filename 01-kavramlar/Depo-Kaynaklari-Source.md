@@ -1,4 +1,4 @@
-# 
+
 
 ## Tanım
 Depo kaynakları (Source), Winget'in kurulum dosyalarını indirdiği güvenli çevrimiçi sunuculardır. Varsayılan olarak Microsoft'un kendi resmi uygulama mağazası ve açık kaynaklı Winget topluluk deposu tanımlı gelir. Programlar doğrudan resmi kaynaklardan çekildiği için sahte veya virüslü dosya indirme riski ortadan kalkar.

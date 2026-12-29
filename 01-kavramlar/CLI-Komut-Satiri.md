@@ -1,4 +1,4 @@
-CLI-Komut-Satiri
+
 # Winget ile otomatik yazılım kurulumu
 Tanım 
 

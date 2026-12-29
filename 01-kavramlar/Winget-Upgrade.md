@@ -1,4 +1,4 @@
-# 
+
 
 ## Tanım
 Winget upgrade komutu, bilgisayarımda kurulu olan tüm programların yeni sürümlerini tek seferde tarar ve günceller. Normalde her programı tek tek açıp güncelleme kontrolü yapmak gerekirken bu komut tüm işi saniyeler içinde halleder. Sistem güvenliğini korumak ve eski sürümlerden kurtulmak için en sık kullandığım özelliktir.
