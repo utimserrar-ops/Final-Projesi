@@ -19,4 +19,4 @@ Geleneksel yöntemlerle bilgisayarlara tek tek yazılım kurmak hem ciddi zaman 
 - **Standardizasyon:** Birden fazla bilgisayara aynı yazılım paketlerini eksiksiz ve aynı sürümle dağıtmak.
 - **Sürdürülebilir Bakım:** Sistemdeki tüm yazılımları tek komutla güncel tutarak güvenlik açıklarını önlemek.
 
----
+--- 
