@@ -1,12 +1,19 @@
+CLI-Komut-Satiri
 # Winget ile otomatik yazılım kurulumu
+Tanım 
 
-## Tanım
-(2-4 cümle, kendi cümlelerinle)
+CLI (Command Line Interface / Komut Satırı Arayüzü), bilgisayara fare ve grafiksel pencereler yerine doğrudan metin tabanlı komutlar yazarak talimat vermemizi sağlayan arayüzdür. Kullanıcılar işletim sistemiyle veya Winget gibi araçlarla doğrudan iletişim kurarak kurulum ve yönetim işlemlerini çok daha hızlı gerçekleştirir.
 
-## İlgili notlar
-- [[ ]]
 
-## Kısa örnek
+ilgili notlar
+- [[powershell]]
+- [[paket-yoneticisi]]
+- [[Winget-Search-ve-ID]]
+- [[Winget-Upgrade]]
+
+Kısa örnek
+
+Komut satırını açıp bilgisayarda kurulu programları listelemek için şu komut yazılır: wignet list
 
 Etiketler: #temel
 
